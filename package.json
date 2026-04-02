@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "Casa Torre — Luxury Villa, Marbella",
   "scripts": {
+    "build": "echo 'Static site — no build required'",
     "start": "npx serve . -l $PORT"
   }
 }
