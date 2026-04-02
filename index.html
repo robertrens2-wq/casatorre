@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casa Torre — Luxury Villa, Marbella</title>
+  <meta name="description" content="Casa Torre is a private luxury villa within the Los Arqueros Golf & Country Club, Marbella — four bedrooms, panoramic Mediterranean views, and a south-facing pool terrace.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav class="nav" id="nav" aria-label="Main navigation">
+    <a href="index.html" class="nav__logo">Casa Torre</a>
+
+    <div class="nav__links">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">The Property</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="enquire.html">Enquire</a>
+    </div>
+
+    <button class="nav__hamburger" id="navHamburger" aria-label="Open navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile drawer -->
+  <div class="nav__mobile" id="navMobile" role="dialog" aria-label="Mobile navigation">
+    <a href="index.html" class="active">Home</a>
+    <a href="about.html">The Property</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="enquire.html">Enquire</a>
+  </div>
+  <div class="nav__overlay" id="navOverlay"></div>
+
+
+  <!-- ============================================================
+       1. HERO
+       ============================================================ -->
+  <section class="hero" id="hero">
+    <div class="hero__image">
+      <img
+        src="pictures/IMG_8625_v2.jpg"
+        alt="Casa Torre terrace with palm trees and Mediterranean views"
+        fetchpriority="high"
+      >
+    </div>
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Los Arqueros · Marbella · Spain</p>
+      <h1 class="hero__title">Casa Torre</h1>
+      <p class="hero__subtitle">A Private Retreat Above the Costa del Sol</p>
+      <div class="hero__cta">
+        <a href="about.html" class="btn btn--light">Discover the Villa</a>
+      </div>
+    </div>
+    <div class="hero__scroll" aria-hidden="true">
+      <div class="hero__scroll-line"></div>
+      <span class="hero__scroll-text">Scroll</span>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       2. INTRO STRIP
+       ============================================================ -->
+  <section class="intro-strip">
+    <div class="intro-strip__inner">
+      <span class="label" data-animate>A Private Retreat in Andalucía</span>
+      <h2 class="heading-display" data-animate data-delay="100">
+        Where Andalucía's Glamour<br>
+        <em>Meets the Mountains</em>
+      </h2>
+      <div class="intro-strip__body">
+        <div class="body-text" data-animate data-delay="200">
+          <p>
+            Nestled within the exclusive gated enclave of Los Arqueros Golf &amp; Country Club,
+            high above the Bay of Málaga, Casa Torre occupies one of the most coveted positions
+            on the western Costa del Sol. The villa is set amid lush, manicured grounds with
+            sweeping views that stretch from the forested foothills of the Sierra de las Nieves
+            all the way south to the shimmering Mediterranean.
+          </p>
+        </div>
+        <div class="body-text" data-animate data-delay="300">
+          <p>
+            Within minutes you will find yourself on the golden sands of Puerto Banús,
+            browsing the boutiques of Marbella's historic old town, or teeing off on one of
+            the finest courses in southern Europe. Casa Torre is a base from which all of the
+            Costa del Sol's pleasures unfold naturally — and a haven to which you return at day's
+            end with gratitude.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       3. OVERLAP SECTION — The Villa
+       ============================================================ -->
+  <section class="overlap-section" style="background: var(--warm-white);">
+    <div class="overlap">
+      <div class="overlap__image" data-animate="fade">
+        <img
+          src="pictures/IMG_3101_v2.jpg"
+          alt="Bright open-plan living and dining room at Casa Torre"
+          loading="lazy"
+        >
+      </div>
+      <div class="overlap__panel" data-animate="fade-right">
+        <span class="label">The Villa</span>
+        <h2 class="heading-display">
+          Elegantly Appointed,<br>
+          <em>Effortlessly Liveable</em>
+        </h2>
+        <div class="body-text" style="margin-top: 24px;">
+          <p>
+            Casa Torre has been lovingly furnished to feel like a private home rather than a
+            rental: warm earthy tones, quality natural materials, original artwork, and spaces
+            that flow effortlessly between indoors and out. Four generously proportioned
+            bedrooms accommodate up to eight guests in genuine comfort.
+          </p>
+          <p>
+            The open-plan living and dining area opens fully onto the south-facing terrace,
+            where a private pool, shaded al fresco dining space, and panoramic views await.
+            Every detail — from the Egyptian-cotton bed linens to the Nespresso on the kitchen
+            counter — has been curated with care.
+          </p>
+        </div>
+        <a href="about.html" class="text-link">Explore the Property</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       4. CINEMATIC IMAGE — Sun, Sea & Sophistication
+       ============================================================ -->
+  <section class="cinematic" aria-label="Cinematic view of the Costa del Sol">
+    <img
+      src="pictures/IMG_3127_v2.jpg"
+      alt="Warm living room interior at Casa Torre"
+      loading="lazy"
+      style="object-position: center 15%;"
+    >
+    <div class="cinematic__overlay"></div>
+    <div class="cinematic__content">
+      <p class="cinematic__eyebrow" data-animate="fade">The Costa del Sol</p>
+      <h2 class="cinematic__title" data-animate="fade" data-delay="150">
+        Sun, Sea &amp; Sophistication
+      </h2>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       5. STATS BAR
+       ============================================================ -->
+  <section class="stats" aria-label="Property statistics">
+    <div class="stats__grid">
+      <div class="stat" data-animate data-delay="0">
+        <p class="stat__number">4</p>
+        <p class="stat__label">Bedrooms</p>
+      </div>
+      <div class="stat" data-animate data-delay="100">
+        <p class="stat__number">8</p>
+        <p class="stat__label">Guests</p>
+      </div>
+      <div class="stat" data-animate data-delay="200">
+        <p class="stat__number">300+</p>
+        <p class="stat__label">Days of Sunshine</p>
+      </div>
+      <div class="stat" data-animate data-delay="300">
+        <p class="stat__number">5'</p>
+        <p class="stat__label">To the First Tee</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       6. THREE-IMAGE TEASER
+       ============================================================ -->
+  <section class="teaser">
+    <div class="teaser__header">
+      <div>
+        <span class="label" data-animate>Photography</span>
+        <h2 class="heading-display" data-animate data-delay="100">
+          A Glimpse of<br><em>Casa Torre</em>
+        </h2>
+      </div>
+    </div>
+
+    <div class="teaser__grid">
+      <div class="teaser__item" data-animate="scale" data-delay="0">
+        <a href="gallery.html" aria-label="View gallery — terrace &amp; pool">
+          <img
+            src="pictures/IMG_8625_v2.jpg"
+            alt="Terrace with palm trees and panoramic views"
+            loading="lazy"
+          >
+          <span class="teaser__caption">Terrace &amp; Pool</span>
+        </a>
+      </div>
+      <div class="teaser__item" data-animate="scale" data-delay="120">
+        <a href="gallery.html" aria-label="View gallery — hallway">
+          <img
+            src="pictures/IMG_3103_v2.jpg"
+            alt="Hallway with arched doorway leading to bedroom"
+            loading="lazy"
+          >
+          <span class="teaser__caption">Interiors</span>
+        </a>
+      </div>
+      <div class="teaser__item" data-animate="scale" data-delay="240">
+        <a href="gallery.html" aria-label="View gallery — living room">
+          <img
+            src="pictures/IMG_3127_v2.jpg"
+            alt="Warm living room with sofa"
+            loading="lazy"
+          >
+          <span class="teaser__caption">Living Spaces</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="teaser__footer" data-animate>
+      <a href="gallery.html" class="text-link">View the Full Gallery</a>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       7. PULL QUOTE
+       ============================================================ -->
+  <section class="pull-quote">
+    <div class="pull-quote__inner" data-animate="scale">
+      <span class="pull-quote__mark" aria-hidden="true">"</span>
+      <blockquote class="pull-quote__text">
+        Every morning begins with coffee on the terrace, the mountains
+        behind you and the shimmer of the Mediterranean in the distance.
+      </blockquote>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       8. CTA SECTION
+       ============================================================ -->
+  <section class="cta-section">
+    <div class="cta-section__inner">
+      <span class="label" data-animate>Your Marbella Home Awaits</span>
+      <h2 class="cta-section__title" data-animate data-delay="100">
+        Experience Casa Torre
+      </h2>
+      <p class="cta-section__subtitle" data-animate data-delay="200">
+        From sun-drenched mornings to starlit evenings — this is your home in Marbella.
+        Private, personal, and unforgettable.
+      </p>
+      <div class="cta-section__buttons" data-animate data-delay="300">
+        <a href="enquire.html" class="btn btn--light">Enquire Now</a>
+        <a href="gallery.html" class="btn btn--outlined">View Gallery</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__main">
+      <div class="footer__brand">
+        <a href="index.html" class="footer__logo">Casa Torre</a>
+        <p class="footer__tagline">
+          A private luxury villa within the Los Arqueros Golf &amp; Country Club,
+          Benahavís — Marbella, Andalucía, Spain.
+        </p>
+        <div class="footer__social" aria-label="Social media">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Pinterest">PT</a>
+        </div>
+      </div>
+
+      <div>
+        <p class="footer__col-title">Explore</p>
+        <ul class="footer__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">The Property</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="enquire.html">Enquire</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer__col-title">The Villa</p>
+        <ul class="footer__links">
+          <li><a href="about.html#living">Living &amp; Dining</a></li>
+          <li><a href="about.html#bedrooms">Bedrooms</a></li>
+          <li><a href="about.html#amenities">Amenities</a></li>
+          <li><a href="about.html#location">Location</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer__col-title">Contact</p>
+        <div class="footer__contact-item">Los Arqueros G&amp;CC<br>Benahavís, Marbella<br>29679 Málaga, Spain</div>
+        <div class="footer__contact-item">
+          <a href="mailto:stay@casatorre.com">stay@casatorre.com</a>
+        </div>
+        <div class="footer__contact-item">
+          <a href="tel:+34600000000">+34 600 000 000</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p class="footer__copy">&copy; 2026 Casa Torre. All rights reserved.</p>
+      <nav class="footer__legal" aria-label="Legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms &amp; Conditions</a>
+        <a href="#">Cookie Policy</a>
+      </nav>
+    </div>
+  </footer>
+
+
+  <script src="main.js"></script>
+</body>
+</html>

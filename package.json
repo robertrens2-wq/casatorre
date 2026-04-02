@@ -1,0 +1,8 @@
+{
+  "name": "casatorre",
+  "version": "1.0.0",
+  "description": "Casa Torre — Luxury Villa, Marbella",
+  "scripts": {
+    "start": "npx serve . -l $PORT"
+  }
+}

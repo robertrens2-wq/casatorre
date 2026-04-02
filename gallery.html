@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — Casa Torre, Marbella</title>
+  <meta name="description" content="Explore the photography of Casa Torre — the terrace, interiors, pool, and the natural beauty of the Los Arqueros setting above Marbella.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav class="nav" id="nav" aria-label="Main navigation">
+    <a href="index.html" class="nav__logo">Casa Torre</a>
+
+    <div class="nav__links">
+      <a href="index.html">Home</a>
+      <a href="about.html">The Property</a>
+      <a href="gallery.html" class="active">Gallery</a>
+      <a href="enquire.html">Enquire</a>
+    </div>
+
+    <button class="nav__hamburger" id="navHamburger" aria-label="Open navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile drawer -->
+  <div class="nav__mobile" id="navMobile" role="dialog" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">The Property</a>
+    <a href="gallery.html" class="active">Gallery</a>
+    <a href="enquire.html">Enquire</a>
+  </div>
+  <div class="nav__overlay" id="navOverlay"></div>
+
+
+  <!-- ============================================================
+       1. PAGE HEADER (no hero image — cream background)
+       ============================================================ -->
+  <header class="gallery-header">
+    <span class="label" data-animate>Photography</span>
+    <h1 class="heading-display" data-animate data-delay="100">
+      The House &amp; <em>Grounds</em>
+    </h1>
+    <p class="gallery-header__subtitle" data-animate data-delay="200">
+      Step inside Casa Torre. Natural light, warm materials,
+      and the ever-present presence of the Andalucían landscape.
+    </p>
+  </header>
+
+
+  <!-- ============================================================
+       2. HORIZONTAL SCROLL STRIP
+       ============================================================ -->
+  <section class="hscroll-section" aria-label="Scrollable image gallery">
+    <div class="hscroll-section__header">
+      <span class="hscroll-section__label">Full collection</span>
+      <span class="hscroll-section__hint" aria-hidden="true">Scroll to explore →</span>
+    </div>
+
+    <div class="h-scroll" id="hScroll" role="region" aria-label="Horizontal scroll gallery">
+
+      <div class="h-scroll__item">
+        <img
+          src="pictures/IMG_8625_v2.jpg"
+          alt="Terrace with palm trees and panoramic Mediterranean views"
+          loading="lazy"
+        >
+        <span class="h-scroll__item-label">Terrace &amp; Pool</span>
+      </div>
+
+      <div class="h-scroll__item">
+        <img
+          src="pictures/IMG_3101_v2.jpg"
+          alt="Bright open-plan living and dining room"
+          loading="lazy"
+        >
+        <span class="h-scroll__item-label">Living Room</span>
+      </div>
+
+      <div class="h-scroll__item">
+        <img
+          src="pictures/IMG_3127_v2.jpg"
+          alt="Warm living room with comfortable sofa"
+          loading="lazy"
+        >
+        <span class="h-scroll__item-label">Lounge</span>
+      </div>
+
+      <div class="h-scroll__item">
+        <img
+          src="pictures/IMG_3103_v2.jpg"
+          alt="Hallway with arched doorway leading to bedroom"
+          loading="lazy"
+        >
+        <span class="h-scroll__item-label">Interiors</span>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       3. MASONRY GALLERY
+       ============================================================ -->
+  <section class="masonry-section">
+    <div class="masonry-section__header">
+      <span class="label" data-animate>Browse</span>
+      <h2 class="heading-display" data-animate data-delay="100" style="font-size: clamp(1.8rem, 3.5vw, 3rem);">
+        Every Corner of <em>Casa Torre</em>
+      </h2>
+    </div>
+
+    <div class="masonry" id="masonryGrid" role="list" aria-label="Gallery grid — click to enlarge">
+
+      <div class="masonry__item" role="listitem" data-animate="scale" data-delay="0">
+        <img
+          src="pictures/IMG_8625_v2.jpg"
+          alt="Terrace with palm trees and Mediterranean views"
+          loading="lazy"
+          data-full="pictures/IMG_8625_v2.jpg"
+          data-caption="Terrace &amp; Pool"
+        >
+      </div>
+
+      <div class="masonry__item" role="listitem" data-animate="scale" data-delay="60">
+        <img
+          src="pictures/IMG_3101_v2.jpg"
+          alt="Open-plan living and dining room"
+          loading="lazy"
+          data-full="pictures/IMG_3101_v2.jpg"
+          data-caption="Living &amp; Dining"
+        >
+      </div>
+
+      <div class="masonry__item" role="listitem" data-animate="scale" data-delay="120">
+        <img
+          src="pictures/IMG_3127_v2.jpg"
+          alt="Warm living room with sofa"
+          loading="lazy"
+          data-full="pictures/IMG_3127_v2.jpg"
+          data-caption="Lounge"
+        >
+      </div>
+
+      <div class="masonry__item" role="listitem" data-animate="scale" data-delay="0">
+        <img
+          src="pictures/IMG_3103_v2.jpg"
+          alt="Hallway with arched doorway"
+          loading="lazy"
+          data-full="pictures/IMG_3103_v2.jpg"
+          data-caption="Interiors"
+        >
+      </div>
+
+      <div class="masonry__item" role="listitem" data-animate="scale" data-delay="60">
+        <img
+          src="pictures/IMG_8625_v2.jpg"
+          alt="Terrace at golden hour"
+          loading="lazy"
+          data-full="pictures/IMG_8625_v2.jpg"
+          data-caption="Terrace — Evening Light"
+        >
+      </div>
+
+      <div class="masonry__item" role="listitem" data-animate="scale" data-delay="120">
+        <img
+          src="pictures/IMG_3127_v2.jpg"
+          alt="Living room detail"
+          loading="lazy"
+          data-full="pictures/IMG_3127_v2.jpg"
+          data-caption="Lounge"
+        >
+      </div>
+
+      <div class="masonry__item" role="listitem" data-animate="scale" data-delay="0">
+        <img
+          src="pictures/IMG_3101_v2.jpg"
+          alt="Dining area with natural light"
+          loading="lazy"
+          data-full="pictures/IMG_3101_v2.jpg"
+          data-caption="Dining Area"
+        >
+      </div>
+
+      <div class="masonry__item" role="listitem" data-animate="scale" data-delay="60">
+        <img
+          src="pictures/IMG_3103_v2.jpg"
+          alt="Hallway and bedroom entrance"
+          loading="lazy"
+          data-full="pictures/IMG_3103_v2.jpg"
+          data-caption="Bedroom Suite"
+        >
+      </div>
+
+      <div class="masonry__item" role="listitem" data-animate="scale" data-delay="120">
+        <img
+          src="pictures/IMG_8625_v2.jpg"
+          alt="Palm terrace and Mediterranean panorama"
+          loading="lazy"
+          data-full="pictures/IMG_8625_v2.jpg"
+          data-caption="Mediterranean Views"
+        >
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       4. GALLERY CTA
+       ============================================================ -->
+  <section class="gallery-cta">
+    <div data-animate="scale">
+      <p class="gallery-cta__text">Seen enough to fall in love?</p>
+      <h2 class="heading-display">
+        <em>Interested in staying?</em>
+      </h2>
+      <a href="enquire.html" class="btn btn--dark">Plan Your Stay</a>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       LIGHTBOX
+       ============================================================ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image lightbox" hidden>
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+    <button class="lightbox__prev" id="lightboxPrev" aria-label="Previous image">&#8249;</button>
+    <div class="lightbox__inner" id="lightboxInner">
+      <img src="" alt="" id="lightboxImg">
+    </div>
+    <button class="lightbox__next" id="lightboxNext" aria-label="Next image">&#8250;</button>
+    <div class="lightbox__counter" id="lightboxCounter" aria-live="polite"></div>
+  </div>
+
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__main">
+      <div class="footer__brand">
+        <a href="index.html" class="footer__logo">Casa Torre</a>
+        <p class="footer__tagline">
+          A private luxury villa within the Los Arqueros Golf &amp; Country Club,
+          Benahavís — Marbella, Andalucía, Spain.
+        </p>
+        <div class="footer__social" aria-label="Social media">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Pinterest">PT</a>
+        </div>
+      </div>
+
+      <div>
+        <p class="footer__col-title">Explore</p>
+        <ul class="footer__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">The Property</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="enquire.html">Enquire</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer__col-title">The Villa</p>
+        <ul class="footer__links">
+          <li><a href="about.html#living">Living &amp; Dining</a></li>
+          <li><a href="about.html#bedrooms">Bedrooms</a></li>
+          <li><a href="about.html#amenities">Amenities</a></li>
+          <li><a href="about.html#location">Location</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer__col-title">Contact</p>
+        <div class="footer__contact-item">Los Arqueros G&amp;CC<br>Benahavís, Marbella<br>29679 Málaga, Spain</div>
+        <div class="footer__contact-item">
+          <a href="mailto:stay@casatorre.com">stay@casatorre.com</a>
+        </div>
+        <div class="footer__contact-item">
+          <a href="tel:+34600000000">+34 600 000 000</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p class="footer__copy">&copy; 2026 Casa Torre. All rights reserved.</p>
+      <nav class="footer__legal" aria-label="Legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms &amp; Conditions</a>
+        <a href="#">Cookie Policy</a>
+      </nav>
+    </div>
+  </footer>
+
+
+  <script src="main.js"></script>
+</body>
+</html>
