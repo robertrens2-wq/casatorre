@@ -284,7 +284,7 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
   transition: transform 0.5s var(--ease);
   flex-direction: column;
 }
-.nav--open .nav__mobile { transform: translateX(0); }
+.nav__mobile.is-open { transform: translateX(0); }
 .nav__mobile a {
   font-family: var(--font-serif);
   font-size: 1.7rem;
@@ -308,7 +308,7 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
   pointer-events: none;
   transition: opacity 0.4s ease;
 }
-.nav--open .nav__overlay { opacity: 1; pointer-events: all; }
+.nav__overlay.is-visible { opacity: 1; pointer-events: all; }
 
 /* ---------------------------------------------------------- */
 /* 7. HERO                                                    */
