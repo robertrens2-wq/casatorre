@@ -7,32 +7,24 @@
   <meta name="description" content="Enquire about staying at Casa Torre, Marbella. Tell us about your trip and we will be in touch within 24 hours.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- ============================================================
-       NAVIGATION
-       ============================================================ -->
+  <!-- NAV -->
   <nav class="nav scrolled" id="nav" aria-label="Main navigation">
     <a href="index.html" class="nav__logo">Casa Torre</a>
-
     <div class="nav__links">
       <a href="index.html">Home</a>
       <a href="about.html">The Property</a>
       <a href="gallery.html">Gallery</a>
       <a href="enquire.html" class="active">Enquire</a>
     </div>
-
     <button class="nav__hamburger" id="navHamburger" aria-label="Open navigation" aria-expanded="false">
-      <span></span>
-      <span></span>
-      <span></span>
+      <span></span><span></span><span></span>
     </button>
   </nav>
-
-  <!-- Mobile drawer -->
   <div class="nav__mobile" id="navMobile" role="dialog" aria-label="Mobile navigation">
     <a href="index.html">Home</a>
     <a href="about.html">The Property</a>
@@ -42,114 +34,70 @@
   <div class="nav__overlay" id="navOverlay"></div>
 
 
-  <!-- ============================================================
-       SPLIT LAYOUT — Image + Form
-       ============================================================ -->
+  <!-- SPLIT LAYOUT -->
   <main class="enquire-wrap">
 
-    <!-- Left: sticky image -->
-    <div class="enquire-image" aria-hidden="true">
+    <!-- Left: decorative arch panel -->
+    <div class="enquire-panel" aria-hidden="true">
+      <div class="enquire-panel__arch">
+        <p class="enquire-panel__title">Plan Your<br>Stay</p>
+        <div class="enquire-panel__rule"></div>
+        <p class="enquire-panel__sub">Casa Torre<br>Marbella, Espa&ntilde;a</p>
+      </div>
     </div>
 
     <!-- Right: form -->
     <div class="enquire-form-side">
-
       <span class="label" data-animate>Contact Us</span>
-      <h1 class="heading-display" data-animate data-delay="100">
+      <h1 class="heading-display heading-display--navy" data-animate data-delay="100">
         Plan Your <em>Stay</em>
       </h1>
       <p class="enquire-intro" data-animate data-delay="200">
-        We would love to welcome you to Casa Torre. Tell us a little about your
-        trip and we will be in touch within 24 hours to confirm availability,
-        discuss rates, and arrange everything you need.
+        We would love to welcome you to Casa Torre. Tell us about your trip and we will be in touch within 24 hours to confirm availability, discuss rates, and arrange everything you need.
       </p>
 
-      <!-- Enquiry form -->
       <form class="enquiry-form" id="enquiryForm" novalidate data-animate data-delay="300">
-
-        <!-- Row: First + Last name -->
         <div class="form-grid">
+
           <div class="field">
             <label for="firstName">First Name</label>
-            <input
-              type="text"
-              id="firstName"
-              name="firstName"
-              placeholder="Anna"
-              autocomplete="given-name"
-              required
-            >
+            <input type="text" id="firstName" name="firstName" placeholder="Anna" autocomplete="given-name" required>
           </div>
           <div class="field">
             <label for="lastName">Last Name</label>
-            <input
-              type="text"
-              id="lastName"
-              name="lastName"
-              placeholder="García"
-              autocomplete="family-name"
-              required
-            >
+            <input type="text" id="lastName" name="lastName" placeholder="Garc&iacute;a" autocomplete="family-name" required>
           </div>
 
-          <!-- Email -->
           <div class="field field--full">
             <label for="email">Email Address</label>
-            <input
-              type="email"
-              id="email"
-              name="email"
-              placeholder="anna@example.com"
-              autocomplete="email"
-              required
-            >
+            <input type="email" id="email" name="email" placeholder="anna@example.com" autocomplete="email" required>
           </div>
 
-          <!-- Phone -->
           <div class="field field--full">
             <label for="phone">Phone Number</label>
-            <input
-              type="tel"
-              id="phone"
-              name="phone"
-              placeholder="+34 600 000 000"
-              autocomplete="tel"
-            >
+            <input type="tel" id="phone" name="phone" placeholder="+34 600 000 000" autocomplete="tel">
           </div>
 
-          <!-- Dates -->
           <div class="field">
             <label for="arrival">Arrival Date</label>
-            <input
-              type="date"
-              id="arrival"
-              name="arrival"
-              required
-            >
+            <input type="date" id="arrival" name="arrival" required>
           </div>
           <div class="field">
             <label for="departure">Departure Date</label>
-            <input
-              type="date"
-              id="departure"
-              name="departure"
-              required
-            >
+            <input type="date" id="departure" name="departure" required>
           </div>
 
-          <!-- Guests -->
           <div class="field">
             <label for="guests">Number of Guests</label>
             <select id="guests" name="guests" required>
               <option value="" disabled selected>Select</option>
-              <option value="1-2">1 – 2 guests</option>
-              <option value="3-4">3 – 4 guests</option>
-              <option value="5-6">5 – 6 guests</option>
-              <option value="7-8">7 – 8 guests</option>
+              <option value="1-2">1 &ndash; 2 guests</option>
+              <option value="3-4">3 &ndash; 4 guests</option>
+              <option value="5-6">5 &ndash; 6 guests</option>
+              <option value="7-8">7 &ndash; 8 guests</option>
             </select>
           </div>
 
-          <!-- How did you hear -->
           <div class="field">
             <label for="source">How Did You Hear About Us?</label>
             <select id="source" name="source">
@@ -162,66 +110,44 @@
             </select>
           </div>
 
-          <!-- Message -->
           <div class="field field--full">
             <label for="message">Special Requests or Questions</label>
-            <textarea
-              id="message"
-              name="message"
-              placeholder="Tell us about your trip — occasions to celebrate, any accessibility needs, or services you'd like arranged..."
-              rows="5"
-            ></textarea>
+            <textarea id="message" name="message" placeholder="Tell us about your trip — any occasions to celebrate, accessibility needs, or services you&rsquo;d like arranged&hellip;" rows="5"></textarea>
           </div>
 
-        </div><!-- /form-grid -->
-
-        <!-- Submit -->
-        <div class="form-submit-wrap">
-          <button type="submit" class="btn btn--dark btn--full" id="formSubmit">
-            Send Enquiry
-          </button>
         </div>
 
-        <p class="form-note">
-          We typically respond within 24 hours. Your personal details will never be
-          shared with third parties.
-        </p>
-
+        <div class="form-submit-wrap">
+          <button type="submit" class="btn btn--dark btn--full" id="formSubmit">Send Enquiry</button>
+        </div>
+        <p class="form-note">We typically respond within 24 hours. Your personal details will never be shared with third parties.</p>
       </form>
 
-      <!-- Success state (shown after submit) -->
       <div class="form-success" id="formSuccess" aria-live="polite">
         <div class="form-success__icon" aria-hidden="true">&#10003;</div>
         <h2 class="form-success__title">Thank you</h2>
         <p class="form-success__text">
-          Your enquiry has been received. A member of our team will be in touch
-          within 24 hours to discuss your stay at Casa Torre.<br><br>
+          Your enquiry has been received. A member of our team will be in touch within 24 hours.<br><br>
           <a href="index.html" class="text-link" style="margin-top: 8px;">Return home</a>
         </p>
       </div>
+    </div>
 
-    </div><!-- /enquire-form-side -->
   </main>
 
 
-  <!-- ============================================================
-       FOOTER
-       ============================================================ -->
+  <!-- FOOTER -->
   <footer class="footer" role="contentinfo">
     <div class="footer__main">
-      <div class="footer__brand">
+      <div>
         <a href="index.html" class="footer__logo">Casa Torre</a>
-        <p class="footer__tagline">
-          A private luxury villa within the Los Arqueros Golf &amp; Country Club,
-          Benahavís — Marbella, Andalucía, Spain.
-        </p>
+        <p class="footer__tagline">A private luxury villa within Los Arqueros Golf &amp; Country Club, Benahavis &mdash; Marbella, Andaluc&iacute;a, Spain.</p>
         <div class="footer__social" aria-label="Social media">
           <a href="#" aria-label="Instagram">IG</a>
           <a href="#" aria-label="Facebook">FB</a>
           <a href="#" aria-label="Pinterest">PT</a>
         </div>
       </div>
-
       <div>
         <p class="footer__col-title">Explore</p>
         <ul class="footer__links">
@@ -231,7 +157,6 @@
           <li><a href="enquire.html">Enquire</a></li>
         </ul>
       </div>
-
       <div>
         <p class="footer__col-title">The Villa</p>
         <ul class="footer__links">
@@ -241,29 +166,23 @@
           <li><a href="about.html#location">Location</a></li>
         </ul>
       </div>
-
       <div>
         <p class="footer__col-title">Contact</p>
-        <div class="footer__contact-item">Los Arqueros G&amp;CC<br>Benahavís, Marbella<br>29679 Málaga, Spain</div>
-        <div class="footer__contact-item">
+        <div class="footer__contact">
+          <p>Los Arqueros G&amp;CC<br>Benahavis, Marbella<br>29679 M&aacute;laga, Spain</p>
           <a href="mailto:stay@casatorre.com">stay@casatorre.com</a>
-        </div>
-        <div class="footer__contact-item">
           <a href="tel:+34600000000">+34 600 000 000</a>
         </div>
       </div>
     </div>
-
     <div class="footer__bottom">
       <p class="footer__copy">&copy; 2026 Casa Torre. All rights reserved.</p>
       <nav class="footer__legal" aria-label="Legal">
         <a href="#">Privacy Policy</a>
         <a href="#">Terms &amp; Conditions</a>
-        <a href="#">Cookie Policy</a>
       </nav>
     </div>
   </footer>
-
 
   <script src="main.js"></script>
 </body>
